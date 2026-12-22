@@ -70,7 +70,7 @@ section{padding:60px 20px}
 .pkg-card.hidden-pkg.show{display:block}
 .pkg-card{background:var(--dark3);border:1px solid rgba(255,255,255,.07);border-radius:14px;overflow:hidden;cursor:pointer;transition:border-color .3s}
 .pkg-card.featured{border-color:rgba(201,168,76,.4);box-shadow:0 0 30px rgba(201,168,76,.08)}
-.pkg-img-wrap{position:relative;height:190px;overflow:hidden}
+.pkg-img-wrap{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden}
 .pkg-img-wrap img{width:100%;height:100%;object-fit:cover;filter:brightness(.8);transition:transform .5s}
 .pkg-card:active .pkg-img-wrap img{transform:scale(1.03)}
 .pkg-badge{position:absolute;top:12px;left:12px;background:rgba(13,13,13,.85);backdrop-filter:blur(8px);border:1px solid rgba(201,168,76,.35);color:var(--gold);font-size:.65rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:50px}
@@ -227,3 +227,8 @@ section{padding:80px 48px}
 .dot.active{background:var(--gold);transform:scale(1.3)}
 .modal-photos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:24px}
 .modal-photos img{width:100%;border-radius:10px;object-fit:cover;height:130px;filter:brightness(.85)}
+
+/* Keep the Bromo cover and the full round-trip price legible on small screens. */
+.modal-hero-img[src="JOGJAGO10.png"]{height:auto;aspect-ratio:16/9}
+.modal-price-box{flex-wrap:wrap}
+.modal-photos img:last-child:nth-child(odd){grid-column:1/-1;height:auto;max-height:260px}

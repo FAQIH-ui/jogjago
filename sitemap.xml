@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
 <loc>https://letsgojogja.com/</loc>
-<lastmod>2026-07-25</lastmod>
+<lastmod>2026-12-22</lastmod>
 <changefreq>weekly</changefreq>
 <priority>1.0</priority>
 </url>
@@ -61,8 +61,14 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://letsgojogja.com/paket/paket-wisata-bromo-sunrise-by-train-dari-jogja/</loc>
+<lastmod>2026-12-22</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
 <loc>https://letsgojogja.com/paket/paket-wisata-jogja-custom-tour/</loc>
-<lastmod>2026-07-25</lastmod>
+<lastmod>2026-12-22</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
